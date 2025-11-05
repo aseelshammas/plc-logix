@@ -1,0 +1,2 @@
+*.acd filter=lfs diff=lfs merge=lfs -text
+*.ACD filter=lfs diff=lfs merge=lfs -text
